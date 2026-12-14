@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>João Victor | Portfólio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0c0c16;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #141425;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+.inicio {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.inicio-texto {
+    flex: 1;
+    min-width: 280px;
+}
+
+.inicio h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.inicio h1 span {
+    color: #a78bfa;
+}
+
+.inicio p {
+    color: #c7c7d1;
+    max-width: 550px;
+}
+
+
+.foto-principal {
+    width: 280px;
+    height: 280px;
+
+    object-fit: cover;
+    object-position: center 15%;
+
+    border-radius: 50%;
+    border: 5px solid #a78bfa;
+    box-shadow: 0 0 30px #7c3aed55;
+}
+
+
+.botao {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #7c3aed;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.botao:hover {
+    background: #a78bfa;
+    transform: translateY(-3px);
+}
+
+.titulo {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #a78bfa;
+}
+
+.sobre {
+    background: #141425;
+}
+
+.sobre p {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #d0d0dc;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #19192d;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #343450;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+}
+
+
+.card img {
+    width: 100%;
+    height: 270px;
+
+    object-fit: cover;
+    object-position: center top;
+
+    border-radius: 10px;
+    margin-bottom: 15px;
+
+    filter: brightness(.85);
+    transition: .3s;
+}
+
+.card img.foto-musica {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    object-position: center;
+    background: #0c0c16;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.card:hover img {
+    filter: brightness(1);
+}
+
+
+/* AJUSTE DAS FOTOS DE INFORMÁTICA */
+.card img.foto-informatica {
+    width: 100%;
+    height: 300px;
+
+    object-fit: contain;
+    object-position: center;
+
+    background: #0c0c16;
+    border-radius: 10px;
+    padding: 5px;
+
+    filter: brightness(.95);
+    transition: .3s;
+}
+
+
+.card h3 {
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #c7c7d1;
+}
+
+.livro {
+    background: #141425;
+}
+
+.livro-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.livro img {
+    width: 230px;
+    max-height: 330px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 0 25px #000;
+}
+
+.livro-texto {
+    max-width: 500px;
+}
+
+.livro-texto h3 {
+    color: #a78bfa;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.livro-texto p {
+    color: #d0d0dc;
+}
+
+.contato {
+    text-align: center;
+}
+
+.contato p {
+    color: #d0d0dc;
+}
+
+footer {
+    background: #141425;
+    padding: 25px;
+    text-align: center;
+    color: #aaa;
+}
+
+@media (max-width: 650px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    .inicio {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .inicio h1 {
+        font-size: 34px;
+    }
+
+    .foto-principal {
+        width: 220px;
+        height: 220px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">João Victor.</div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#informatica">Informática</a>
+        <a href="#musica">Música</a>
+        <a href="#livro">Escrita</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="inicio" id="inicio">
+    <div class="inicio-texto">
+        <h1>Olá, eu sou <span>João Victor</span></h1>
+
+        <p>
+            Estudante de Técnico em Informática, músico,
+            cantor, compositor e escritor.
+            Este é meu espaço para apresentar meus
+            conhecimentos, experiências e projetos.
+        </p>
+
+        <a href="#sobre" class="botao">Conheça minha história</a>
+    </div>
+
+    <img src="imagens/retrato.png"
+         alt="Foto de João Victor"
+         class="foto-principal">
+</section>
+
+<section class="sobre" id="sobre">
+    <h2 class="titulo">Sobre mim</h2>
+
+    <p>
+        Meu nome é João Victor Alves Reis, tenho 21 anos
+        e sou estudante do curso Técnico em Informática.
+        Ao longo da minha trajetória, venho desenvolvendo
+        conhecimentos na área da tecnologia, desde a
+        manutenção de computadores até a programação.
+
+        Além da informática, sou músico, cantor,
+        compositor e escritor. A música e a escrita
+        fazem parte da minha identidade e representam
+        formas de expressar meus pensamentos,
+        sentimentos e criatividade.
+    </p>
+</section>
+
+<section id="informatica">
+    <h2 class="titulo">Conhecimentos em Informática</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="imagens/fotomanutencao.png"
+                 alt="Atividade de informática"
+                 class="foto-informatica">
+            <h3>Manutenção de computadores</h3>
+
+            <p>
+                Conhecimentos em hardware, montagem,
+                manutenção preventiva e corretiva,
+                instalação de sistemas e identificação
+                de problemas.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/foto-pc.jfif"
+                 alt="Estudos de programação"
+                 class="foto-informatica">
+
+            <h3>Programação</h3>
+
+            <p>
+                Aprendizado em HTML, CSS e JavaScript,
+                criação de páginas e desenvolvimento
+                de interfaces.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/fotocabo.png"
+                 alt="Estudos de redes"
+                 class="foto-informatica">
+
+            <h3>Redes de computadores</h3>
+
+            <p>
+                Estudos sobre configuração de redes,
+                endereçamento IP, servidores,
+                compartilhamento e segurança.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<section id="musica">
+    <h2 class="titulo">Minha trajetória na Música</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="imagens/aula-violao.png"
+                 alt="Aula de violão"
+                 class="foto-musica">
+
+            <h3>Aulas de violão</h3>
+
+            <p>
+                Compartilho meus conhecimentos musicais
+                ensinando violão e ajudando outras
+                pessoas a desenvolverem suas habilidades.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/aula-bateria.png"
+                 alt="Aula de bateria"
+                 class="foto-musica">
+
+            <h3>Aulas de bateria</h3>
+
+            <p>
+                Ensino técnicas e ritmos na bateria,
+                ajudando meus alunos a desenvolverem
+                coordenação, ritmo e expressão musical.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/aula-canto.png"
+                 alt="Aula de canto"
+                 class="foto-musica">
+
+            <h3>Aulas de canto</h3>
+
+            <p>
+                Ajudo meus alunos a descobrirem suas vozes,
+                desenvolverem técnicas vocais e expressarem
+                seus sentimentos através da música.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="livro" id="livro">
+    <h2 class="titulo">Minha trajetória como Escritor</h2>
+
+    <div class="livro-conteudo">
+        <img src="imagens/capadolivro.jpg.png"
+             alt="Livro A Vida Além da Visão">
+
+        <div class="livro-texto">
+            <h3>A Vida Além da Visão</h3>
+
+            <p>
+                A escrita é uma das minhas formas de
+                expressão. Sou autor do livro
+                "A Vida Além da Visão", uma obra
+                baseada em acontecimentos reais.
+
+                A publicação representa uma parte
+                importante da minha trajetória
+                como escritor, reunindo histórias,
+                reflexões e experiências.
+            </p>
+
+            <p>
+                Colaboração: Mary Araújo.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="contato" id="contato">
+    <h2 class="titulo">Vamos nos conectar?</h2>
+
+    <p>
+        Obrigado por conhecer um pouco da minha história!
+        Este portfólio representa minha evolução na
+        informática, na música e na escrita.
+    </p>
+
+    <a href="mailto:seuemail@exemplo.com" class="botao">
+        Entre em contato
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 João Victor Alves Reis | Meu Portfólio</p>
+</footer>
+
+</body>
+</html>imagens/atividade.jpg.jfif
